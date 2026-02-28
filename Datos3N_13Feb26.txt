@@ -1,0 +1,14 @@
+Nombre : william
+Apellidos : gutierrez
+Edad : 18
+Telefono : 9612812971
+Estatura : 1.75
+Genero : Masculino
+
+Nombre : william
+Apellidos : gutierrez
+Edad : 23
+Telefono : 9612812988
+Estatura : 1.78
+Genero : Masculino
+
